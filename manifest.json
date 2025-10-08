@@ -1,0 +1,17 @@
+{
+  "name": "Marco.dev",
+  "short_name": "Marco.dev",
+  "description": "Full-stack developer portfolio specializing in web development, blockchain, and automation",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#147efb",
+  "icons": [
+    {
+      "src": "img/fedev.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

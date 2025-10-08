@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Disallow privacy policy from search engines
+User-agent: *
+Disallow: /privacy-policy.html
+
+# Sitemap location
+Sitemap: https://marco.dev/sitemap.xml

@@ -3,61 +3,174 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Informativa sulla Privacy</title>
+    <meta name="description" content="Informativa sulla privacy di Marco.dev - Scopri come gestiamo i tuoi dati.">
+    <meta name="robots" content="noindex, follow">
+    <title>Informativa sulla Privacy - Marco.dev</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="img/fedev.svg">
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
         body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
+            font-family: 'Roboto', 'Segoe UI', Arial, sans-serif;
+            line-height: 1.8;
+            color: #2d2e32;
+            background-color: #fff;
+            max-width: 900px;
             margin: 0 auto;
-            padding: 20px;
+            padding: 40px 20px;
         }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: 30px;
+            color: #147efb;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s ease;
+        }
+        
+        .back-link:hover {
+            transform: translateX(-5px);
+            text-decoration: underline;
+        }
+        
         h1 {
-            color: #2c3e50;
-            border-bottom: 2px solid #3498db;
-            padding-bottom: 10px;
+            color: #147efb;
+            border-bottom: 3px solid #147efb;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+            font-size: 2.5em;
         }
+        
         h2 {
-            color: #2980b9;
+            color: #147efb;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.8em;
         }
+        
+        p {
+            margin-bottom: 15px;
+        }
+        
         .last-updated {
             font-style: italic;
-            color: #7f8c8d;
-        }
-        .contact {
-            background-color: #ecf0f1;
-            padding: 15px;
+            color: #555;
+            background-color: #f9f9f9;
+            padding: 10px 15px;
             border-radius: 5px;
-            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .contact {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            border-left: 4px solid #147efb;
+        }
+        
+        .contact a {
+            color: #147efb;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .contact a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 20px 15px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            h2 {
+                font-size: 1.5em;
+            }
         }
     </style>
 </head>
 <body>
-    <h1>Informativa sulla Privacy</h1>
-    <p class="last-updated">Ultimo aggiornamento: <span id="lastUpdated">[Inserire data]</span></p>
+    <a href="index.html" class="back-link">← Torna al sito</a>
     
-    <p>Benvenuti sul sito web <span id="websitename">[Nome del sito]</span>. La vostra privacy è importante per noi.</p>
+    <h1>Informativa sulla Privacy (GDPR)</h1>
+    <p class="last-updated">Ultimo aggiornamento: 8 Ottobre 2025</p>
+    
+    <p>Benvenuti sul sito web <strong>Marco.dev</strong>. La presente informativa è redatta ai sensi del Regolamento (UE) 2016/679 (GDPR) e descrive come trattiamo i vostri dati personali.</p>
 
-    <h2>Raccolta dei dati</h2>
-    <p>Questo sito web non utilizza cookie e non raccoglie alcun dato personale dei visitatori.</p>
+    <h2>1. Titolare del Trattamento</h2>
+    <p><strong>Marco</strong><br>
+    Email: <a href="mailto:marcode.dev@gmail.com" style="color: #147efb;">marcode.dev@gmail.com</a><br>
+    Sede: Genoa, Italia</p>
 
-    <h2>Informazioni di navigazione</h2>
-    <p>Come molti siti web, il nostro server web registra automaticamente le richieste di pagina effettuate quando visitate il nostro sito. Queste "informazioni di log del server" includono il vostro indirizzo IP, il tipo di browser, le pagine di riferimento/uscita e il sistema operativo. Utilizziamo queste informazioni per l'amministrazione del sito e l'analisi delle tendenze di utilizzo aggregate. Queste informazioni non sono associate a dati personalmente identificabili.</p>
+    <h2>2. Dati Raccolti e Finalità del Trattamento</h2>
+    <p><strong>Questo sito web NON utilizza cookie di profilazione</strong> e non raccoglie dati personali tramite form o registrazioni.</p>
+    
+    <h3>Dati di navigazione (Log del server)</h3>
+    <p>Durante la normale navigazione, i sistemi informatici acquisiscono automaticamente alcuni dati tecnici, tra cui:</p>
+    <ul style="margin-left: 20px; margin-bottom: 15px;">
+        <li>Indirizzo IP</li>
+        <li>Tipo di browser e sistema operativo</li>
+        <li>Data e ora di accesso</li>
+        <li>Pagine visitate</li>
+        <li>Pagina di provenienza (referrer)</li>
+    </ul>
+    <p><strong>Base giuridica:</strong> Legittimo interesse del Titolare (art. 6, par. 1, lett. f) GDPR) per la sicurezza del sito e analisi statistiche aggregate.</p>
+    <p><strong>Conservazione:</strong> Questi dati sono conservati temporaneamente solo per il tempo strettamente necessario e vengono automaticamente cancellati dopo 90 giorni.</p>
 
-    <h2>Modifiche a questa informativa</h2>
-    <p>Ci riserviamo il diritto di aggiornare o modificare questa informativa in qualsiasi momento. Vi invitiamo a consultare periodicamente questa pagina per eventuali modifiche.</p>
+    <h2>3. Cookie</h2>
+    <p>Questo sito <strong>non utilizza cookie di profilazione o tracciamento</strong>. Potrebbero essere utilizzati esclusivamente cookie tecnici strettamente necessari al funzionamento del sito, che non richiedono consenso.</p>
+
+    <h2>4. Servizi di Terze Parti</h2>
+    <p>Il sito può collegarsi a servizi esterni (GitHub, LinkedIn) che hanno proprie politiche sulla privacy. Ti invitiamo a consultare le loro informative:</p>
+    <ul style="margin-left: 20px; margin-bottom: 15px;">
+        <li><strong>GitHub:</strong> <a href="https://docs.github.com/en/site-policy/privacy-policies" target="_blank" style="color: #147efb;">Privacy Policy</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/legal/privacy-policy" target="_blank" style="color: #147efb;">Privacy Policy</a></li>
+    </ul>
+
+    <h2>5. I Tuoi Diritti (artt. 15-22 GDPR)</h2>
+    <p>In conformità al GDPR, hai diritto a:</p>
+    <ul style="margin-left: 20px; margin-bottom: 15px;">
+        <li><strong>Accesso:</strong> Ottenere conferma dell'esistenza o meno di dati personali</li>
+        <li><strong>Rettifica:</strong> Correggere dati inesatti</li>
+        <li><strong>Cancellazione:</strong> Richiedere la cancellazione dei dati</li>
+        <li><strong>Limitazione:</strong> Limitare il trattamento dei dati</li>
+        <li><strong>Portabilità:</strong> Ricevere i dati in formato strutturato</li>
+        <li><strong>Opposizione:</strong> Opporti al trattamento</li>
+        <li><strong>Revoca del consenso:</strong> Revocare il consenso precedentemente prestato</li>
+        <li><strong>Reclamo:</strong> Proporre reclamo all'Autorità Garante (<a href="https://www.garanteprivacy.it" target="_blank" style="color: #147efb;">www.garanteprivacy.it</a>)</li>
+    </ul>
+
+    <h2>6. Sicurezza dei Dati</h2>
+    <p>Adottiamo misure tecniche e organizzative adeguate per garantire un livello di sicurezza adeguato al rischio, come previsto dall'art. 32 GDPR.</p>
+
+    <h2>7. Trasferimento Dati Extra-UE</h2>
+    <p>I dati non vengono trasferiti verso paesi terzi al di fuori dell'Unione Europea.</p>
+
+    <h2>8. Modifiche alla Privacy Policy</h2>
+    <p>Ci riserviamo il diritto di modificare o aggiornare questa informativa in qualsiasi momento. La data dell'ultimo aggiornamento è sempre indicata in alto. Ti invitiamo a consultare periodicamente questa pagina.</p>
 
     <div class="contact">
-        <h2>Contattaci</h2>
-        <p>Se avete domande su questa informativa sulla privacy, potete contattarci a: <span id="contactEmail">[Inserire indirizzo email o form di contatto]</span></p>
+        <h2>9. Contatti</h2>
+        <p>Per esercitare i tuoi diritti o per qualsiasi domanda riguardante il trattamento dei dati personali, puoi contattare il Titolare del Trattamento:</p>
+        <p><strong>Email:</strong> <a href="mailto:marcode.dev@gmail.com">marcode.dev@gmail.com</a></p>
+        <p style="margin-top: 15px; font-size: 0.9em; color: #666;">
+            Per informazioni sul GDPR e sui tuoi diritti, visita il sito dell'Autorità Garante per la Protezione dei Dati Personali: 
+            <a href="https://www.garanteprivacy.it" target="_blank">www.garanteprivacy.it</a>
+        </p>
     </div>
-
-    <script>
-        // Aggiornare queste variabili con le informazioni del vostro sito
-        document.getElementById('lastUpdated').textContent = '5 Luglio 2024';
-        document.getElementById('contactEmail').textContent = 'marcode.dev@gmail.com';
-        document.getElementById('websitename').textContent = 'marco-dev.it';
-    </script>
 </body>
 </html>

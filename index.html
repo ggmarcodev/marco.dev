@@ -3,13 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Marco.dev</title>
+    
+    <!-- SEO Meta Tags -->
+    <title>Marco.dev - Full-Stack Developer | Web & Blockchain Solutions</title>
+    <meta name="description" content="Full-stack developer from Genoa, Italy specializing in web development, blockchain automation, and smart contracts. Expert in Python, JavaScript, C++, and EVM blockchain operations.">
+    <meta name="keywords" content="full-stack developer, web developer, blockchain developer, Python, JavaScript, smart contracts, EVM, Genoa developer, Italy">
+    <meta name="author" content="Marco">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Marco.dev - Full-Stack Developer">
+    <meta property="og:description" content="Full-stack developer specializing in web development, blockchain automation, and smart contracts.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://marco.dev">
+    <meta property="og:image" content="https://marco.dev/img/io.png">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Marco.dev - Full-Stack Developer">
+    <meta name="twitter:description" content="Full-stack developer specializing in web development and blockchain automation.">
+    <meta name="twitter:image" content="https://marco.dev/img/io.png">
+    
+    <!-- Favicon & PWA -->
+    <link rel="icon" type="image/svg+xml" href="img/fedev.svg">
+    <link rel="apple-touch-icon" href="img/fedev.svg">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#147efb">
+    
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+    
+    <!-- Stylesheets -->
     <link rel="stylesheet" href="style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 </head>
 <body>
-    <div class="container-fluid navb">
+    <div class="container-fluid navb" id="navbar">
         <div class="row">
             <div class="col-3 col-md-6 col-lg-8">
                 <a href="index.html" id="dev">Marco.dev</a>
@@ -29,196 +61,239 @@
         </div>
     </div>
 
-    <!-- main section -->
-    <br><br>
-    <div class="container">
-        <div class="row">
-            <div class="col">
-                <h1 class="bigtitolo">Full-stack developer</h1>
-                <p class="pr">Hello, I am Marco! Passionate Developer from Italy. 📍</p>
-                
-
-
-            </div>
-            <div class="col d-flex justify-content-center align-items-center">
-                <div class="foto"></div>  
-            </div>
-        </div>
-
-        
-        <div class="row">
-            <div class="col-sm-12">
-                <div class="techstack">
-                    <p id="dacentr"> - Tech stack - </p>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 order-2 order-lg-1 text-center text-lg-start">
+                    <h1 class="bigtitolo">Full-stack developer</h1>
+                    <p class="pr">Hello, I am Marco! Passionate Developer from Italy. 📍</p>
                 </div>
-                
-                <div class="coding">
-                    <div class="pg"><img class="logo" src="img/c.png">&nbsp;&nbsp;&nbsp;&nbsp;C & C++</div>
-                    <div class="pg"><img class="logo" src="img/java.png">&nbsp;&nbsp;&nbsp; Java</div>
-                    <div class="pg"><img class="logo" src="img/python.png"> Python</div>
-                    <div class="pg"><img class="logo" src="img/js.png">Javascript</div>
-                    <div class="pg"><img class="logo" src="img/htcs.png">HTML/CSS</div>
-                    
+                <div class="col-lg-6 order-1 order-lg-2 d-flex justify-content-center mb-4 mb-lg-0">
+                    <div class="foto"></div>  
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p id="dacentr">Tech Stack</p>
+                    <div class="coding">
+                        <div class="pg"><img class="logo" src="img/c.png" alt="C++ logo">C & C++</div>
+                        <div class="pg"><img class="logo" src="img/java.png" alt="Java logo">Java</div>
+                        <div class="pg"><img class="logo" src="img/python.png" alt="Python logo">Python</div>
+                        <div class="pg"><img class="logo" src="img/js.png" alt="JavaScript logo">JavaScript</div>
+                        <div class="pg"><img class="logo" src="img/htcs.png" alt="HTML CSS logo">HTML/CSS</div>
+                    </div>
                 </div>
             </div>
         </div>
-        <br><br><br><br><br>
-        <!-- aboutme  -->
-        
-        <div class="row extended-background" id="about">
-            <div class="col colrotate">
-                <img src="img/pc.png" id="pcimg">
-                
-                
-            </div>
-            <div class="col coltohide">
-                
-                    <img src="img/2.png" id="rotate">
-                    <img src="img/emoji.png" id="emoji">
-                
-            </div>
+    </section>
 
-            <div class="col">
-                <h1 class="bluh1">About me</h1>
-                <h1 class="">Full-stack Developer based in Genoa, Italy 📍 </h1>
-                <p class="prnc">Ciao ! My name is Marco and I am a full-stack Developer.
-                    My passion is to create full applications from the scratch.
-                    I love back-end shanenigans while creating a pleasing UI/UX
-                    for the users.
-                    I work with many different languages and right now I am
-                    mainly focusing in blockchain interaction and smart
-                    contracts.
-                </p>
+    <!-- About Me Section -->
+    <section class="extended-background" id="about">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h1 class="bluh1">About Me</h1>
+                    <p class="subtitle">Full-stack Developer based in Genoa, Italy 📍</p>
+                </div>
             </div>
             
-
-
-        </div>
-
-        <br><br>
-        <!-- portfoglio -->
-        <div class="row" id="projects">
-            <div class="col d-flex justify-content-center align-items-center">
-                <h1 class="bluh1">Portfolio</h1>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col d-flex justify-content-center align-items-center">
-                <p class="bigp">Each project a unique piece of development</p>
-            </div>
-        </div>
-
-        <div class="dividiprogetto"></div>
-
-        <div class="row">
-            <div class="col">
-                <h1 class="bluh1nc">Telegram Channels scraper</h1>
-                <p class="prnc">A bot that scrapes a given amount of selected telegram channels/groups with the intent of extracting
-                    data,
-                    analyze the content, notify the user under chosen circumstances. Fully customizable.
-                </p>
-            </div>
-            <div class="col d-flex justify-content-center">
-                <img src="img/scraper.webp" class="projectimg">
-            </div>
-        </div>
-        
-        <div class="dividiprogetto"></div>
-
-        <div class="row">
-            <div class="col order-2 order-md-1 d-flex justify-content-center">
-                <img src="img/amazonbuy.png" class="projectimg">
-            </div>
-            <div class="col order-1 order-md-2">
-                <h1 class="bluh1nc">Amazon auto-buyer</h1>
-                <p class="prnc">A bot that buys products in Amazon, fully automatic with under 8 seconds buy-time.
-                    Fully customizable: it can buy based on product availability or when the product reaches a chosen price.
-                    Integrated with telegram scraper to auto-buy Amazon best offers
-                    Integrated with Keepa.
-                </p>
-            </div>
-        </div>
-
-        <div class="dividiprogetto"></div>
-
-        <div class="row">
-            <div class="col">
-                <h1 class="bluh1nc">Automation Bot for EVM Blockchain Operations</h1>
-                <p class="prnc">Advanced bot capable of automating various operations on an EVM blockchain, such as Ethereum or Cronos.
-                    The bot is designed to
-                    execute transactions, token swaps, and monitor blockchain events in real-time, improving efficiency and reducing
-                    manual
-                    intervention.
-                </p>
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0 d-flex justify-content-center">
+                    <div class="about-image-wrapper">
+                        <img src="img/pc.png" alt="Workspace setup" class="about-img" loading="lazy">
+                        <div class="decorative-elements coltohide">
+                            <div class="dev-badge">
+                                <div class="badge-glow"></div>
+                                <div class="badge-content">
+                                    <span class="badge-icon">💻</span>
+                                    <span class="badge-text">Full Stack</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
                 
-            </div>
-            <div class="col d-flex justify-content-center">
-                <img src="img/sol.png" class="projectimg">
+                <div class="col-md-6">
+                    <div class="about-content">
+                        <p class="about-text">
+                            <strong>Ciao!</strong> My name is Marco and I am a full-stack Developer.
+                            My passion is to create full applications from scratch.
+                            I love back-end shenanigans while creating a pleasing UI/UX
+                            for the users.
+                        </p>
+                        <p class="about-text">
+                            I work with many different languages and right now I am
+                            mainly focusing on blockchain interaction and smart
+                            contracts.
+                        </p>
+                    </div>
+                </div>
             </div>
         </div>
+    </section>
 
-        <div class="dividiprogetto"></div>
 
-        <div class="row">
-            <div class="col order-2 order-md-1 d-flex justify-content-center">
-                <img src="img/analyz.png" class="projectimg">
-            </div>
-            <div class="col order-1 order-md-2 ">
-                <h1 class="bluh1nc">Network Anomaly Detection System</h1>
-                <p class="prnc">The Network Anomaly Detection System is designed to enhance cybersecurity by monitoring and analyzing
-                    network traffic to
-                    detect unusual patterns that may indicate security threats or breaches. Leveraging machine learning, this system
-                    aims to
-                    identify anomalies in real-time, providing network administrators with timely alerts to mitigate potential risks.
-                </p>
-            </div>
-        </div>
-        <br><br><br><br>
-        <div class="row extended-background" id="contact">
-            <div class="col-12">
-                <h1 class="bluh1">Contact me</h1>
-            </div>
-            <div class="col d-flex justify-content-center">
-                
-                <h1 class="bigp3">Don't be shy! Hit me up! 👇</h1>
-            </div>
-            <br><br>
-        </div>
-        
-        <div class="row extended-background">
-            <div class="col-12 d-flex justify-content-center">
-                <img src="img/pin.png" class="contactimg">
-                <p class="pr">Location:</p>
-                <p class="pr">Genoa,Italy</p>
-            </div>
-            <br>
-            <div class="col-12 d-flex justify-content-center">
-                <img src="img/email.png" class="contactimg">
-                <p class="pr">marcode.dev@gmail.com</p>
-            </div>
-        </div>
-    </div>
+        <!-- Portfolio Section -->
+        <section class="portfolio-section" id="projects">
+            <div class="container">
+                <div class="row mb-5">
+                    <div class="col-12 text-center">
+                        <h1 class="bluh1">Portfolio</h1>
+                        <p class="portfolio-subtitle">Each project a unique piece of development 🚀</p>
+                    </div>
+                </div>
 
-    
-    <!-- Footer -->
-    <div class="container-fluid ftcontainer">
-        <br>
-        <div class="row ">
-            <div class="col-12 d-flex justify-content-center">
-                <a href=""><img src="img/github.png" class="contactimg"></a>
-                <a href=""><img src="img/linkedin.png" class="contactimg"></a>
+                <!-- Project 1 -->
+                <div class="row project-card mb-5 align-items-center">
+                    <div class="col-md-6 order-2 order-md-1">
+                        <div class="project-content">
+                            <h2 class="project-title">Telegram Channels Scraper</h2>
+                            <p class="project-description">
+                                A bot that scrapes selected telegram channels/groups to extract
+                                data, analyze content, and notify users under chosen circumstances. Fully customizable.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Telegram API</span>
+                                <span class="tag">Data Analysis</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 order-1 order-md-2 mb-4 mb-md-0">
+                        <div class="project-image-wrapper">
+                            <img src="img/scraper.webp" alt="Telegram scraper interface" class="projectimg" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="row project-card mb-5 align-items-center">
+                    <div class="col-md-6 mb-4 mb-md-0">
+                        <div class="project-image-wrapper">
+                            <img src="img/amazonbuy.png" alt="Amazon auto-buyer dashboard" class="projectimg" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="project-content">
+                            <h2 class="project-title">Amazon Auto-Buyer</h2>
+                            <p class="project-description">
+                                Fully automatic bot that purchases Amazon products in under 8 seconds.
+                                Customizable to buy based on availability or target price. Integrated with Telegram scraper and Keepa.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Automation</span>
+                                <span class="tag">Web Scraping</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="row project-card mb-5 align-items-center">
+                    <div class="col-md-6 order-2 order-md-1">
+                        <div class="project-content">
+                            <h2 class="project-title">EVM Blockchain Automation Bot</h2>
+                            <p class="project-description">
+                                Advanced bot for automating operations on EVM blockchains like Ethereum or Cronos.
+                                Executes transactions, token swaps, and monitors blockchain events in real-time.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Blockchain</span>
+                                <span class="tag">Web3</span>
+                                <span class="tag">Smart Contracts</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 order-1 order-md-2 mb-4 mb-md-0">
+                        <div class="project-image-wrapper">
+                            <img src="img/sol.png" alt="Blockchain automation bot" class="projectimg" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="row project-card mb-5 align-items-center">
+                    <div class="col-md-6 mb-4 mb-md-0">
+                        <div class="project-image-wrapper">
+                            <img src="img/analyz.png" alt="Network anomaly detection dashboard" class="projectimg" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="project-content">
+                            <h2 class="project-title">Network Anomaly Detection System</h2>
+                            <p class="project-description">
+                                Cybersecurity system that monitors and analyzes network traffic to detect unusual patterns.
+                                Uses machine learning to identify anomalies in real-time and alert administrators.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Machine Learning</span>
+                                <span class="tag">Cybersecurity</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
-            <br><br><br>
-        <div class="row">
-            <div class="col-12 d-flex justify-content-center">
-                <p class="ftp">Copyright © 2024. All rights are reserved</h3>
-                <a href="privacy-policy.html">Informativa sulla Privacy</a>
+        </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h1 class="bluh1">Contact Me</h1>
+                    <p class="bigp3">Don't be shy! Hit me up! 👇</p>
+                </div>
             </div>
-        </div>    
             
+            <div class="row justify-content-center">
+                <div class="col-md-5 col-lg-4 mb-4">
+                    <div class="contact-card">
+                        <img src="img/pin.png" class="contactimg mb-3" alt="Location icon" loading="lazy">
+                        <p class="contact-label">Location</p>
+                        <p class="contact-value">Genoa, Italy</p>
+                    </div>
+                </div>
+                <div class="col-md-5 col-lg-4 mb-4">
+                    <div class="contact-card">
+                        <img src="img/email.png" class="contactimg mb-3" alt="Email icon" loading="lazy">
+                        <p class="contact-label">Email</p>
+                        <a href="mailto:marcode.dev@gmail.com" class="contact-value email-link">marcode.dev@gmail.com</a>
+                    </div>
+                </div>
+            </div>
         </div>
-    </div>
+    </section>
+
+    <!-- Social & Footer Section -->
+    <section class="social-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 d-flex justify-content-center gap-4 mb-4">
+                    <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="social-link">
+                        <img src="img/github.png" class="social-img" alt="GitHub logo" loading="lazy">
+                    </a>
+                    <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="social-link">
+                        <img src="img/linkedin.png" class="social-img" alt="LinkedIn logo" loading="lazy">
+                    </a>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="copyright-text">Copyright © 2025. All rights are reserved</p>
+                    <a href="privacy-policy.html" class="privacy-link-highlight">📄 Informativa sulla Privacy</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        ↑
+    </button>
         
     
     
@@ -240,5 +315,8 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
         integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
         crossorigin="anonymous"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
 </body>
 </html>
